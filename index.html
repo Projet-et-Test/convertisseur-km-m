@@ -1,0 +1,29 @@
+<html><head>
+<title>Convertisseur 2022</title>
+<style>font-family:Courier New; text-align: center; </style>
+</head>
+<body>
+<center>
+Convertisseur des kilomètres en mètres.
+<br>
+<br>
+Valeur en Kilomètre : <input type="text" id="a" size="50">
+<br>
+<br>
+Valeur en mètre : <input type="text" id="b" size="50" disabel>
+<br>
+
+<button onclick="javascript:convertir()">Converti</button>
+</form>
+<script type="text/javascript">
+
+function convertir(){
+var a=document.getElementById('a'); 
+var b=document.getElementById('b'); 
+
+b.value=parseFloat(a.value)*1000;
+}
+</script>
+</center>
+</body>
+</html>
